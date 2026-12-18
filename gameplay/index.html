@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stranger Than Heaven Gameplay — Combat, Weapons & Showman Systems (2027)</title>
+<meta name="description" content="How Stranger Than Heaven plays: left/right-hand combat, charged attacks, grapples, weapons from knives to katanas, and the showman system — collect sounds, craft music and stage shows.">
+<link rel="canonical" href="https://stranger-than-heaven.395632882.workers.dev/gameplay/">
+<style>
+
+:root{--bg:#100c09;--bg2:#15100c;--panel:#1a130d;--panel2:#211811;--line:#382a1f;--line2:#4c3a2b;--ink:#f0e7d6;--muted:#b7a78f;--dim:#85755f;--accent:#e2b34a;--accent2:#d4462e;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;--serif:Georgia,"Times New Roman","Songti SC",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.68;font-size:16px;background-image:radial-gradient(circle at 80% -10%,rgba(226,179,74,.08),transparent 46%),linear-gradient(rgba(56,42,31,.25) 1px,transparent 1px);background-size:auto,100% 70px}
+a{color:var(--accent)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header.hud{position:sticky;top:0;z-index:50;background:rgba(16,12,9,.94);border-bottom:1px solid var(--line)}
+header.hud .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 22px;flex-wrap:wrap}
+.brand{font-family:var(--serif);font-size:17px;letter-spacing:.06em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{color:var(--accent);font-weight:700}
+.brand span{color:var(--dim);font-family:var(--mono);font-size:10px;letter-spacing:.18em;margin-left:6px}
+nav.main a{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:15px;padding-bottom:2px;border-bottom:1px solid transparent}
+nav.main a:hover,nav.main a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.hero{position:relative;height:460px;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,12,9,.2) 0%,rgba(16,12,9,.45) 40%,rgba(16,12,9,.97) 100%)}
+.hero .htxt{position:absolute;left:0;right:0;bottom:0}
+.hero .htxt .wrap{padding-bottom:26px}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+.hero h1{font-family:var(--serif);font-size:36px;line-height:1.22;letter-spacing:-.3px;max-width:860px;text-shadow:0 2px 20px rgba(0,0,0,.85);font-weight:700}
+.hero p.lede{margin-top:10px;max-width:780px;color:#ddd0ba}
+main{padding-bottom:20px}
+.crumbs{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--dim);padding:20px 0 0;text-transform:uppercase}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--accent)}
+.pagehead{padding:10px 0 6px}
+.pagehead h1{font-family:var(--serif);font-size:32px;line-height:1.22;letter-spacing:-.2px;margin-bottom:10px}
+.lede{color:var(--muted);font-size:17px;max-width:780px}
+section.blk{margin:36px 0}
+h2{font-family:var(--serif);font-size:23px;letter-spacing:-.1px;color:var(--ink);margin-bottom:12px;display:flex;align-items:baseline;gap:10px;font-weight:700}
+h2 .idx{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);font-weight:400}
+h3{font-size:17px;margin:20px 0 6px;color:var(--ink)}
+p{color:var(--muted);margin-bottom:12px}
+p b,li b,td b{color:var(--ink)}
+ul,ol{color:var(--muted);padding-left:20px;margin-bottom:12px}
+li{margin-bottom:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(146px,1fr));gap:8px;margin:22px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);padding:13px 14px;position:relative}
+.fact::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--accent)}
+.fact b{display:block;font-family:var(--serif);font-size:19px;color:var(--accent);line-height:1.3}
+.fact span{font-size:12px;color:var(--dim);display:block;margin-top:2px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:18px 20px;margin:14px 0;position:relative}
+.panel::before{content:"";position:absolute;left:-1px;top:-1px;width:10px;height:10px;border-left:2px solid var(--accent);border-top:2px solid var(--accent)}
+.panel::after{content:"";position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent)}
+.note{border-left:3px solid var(--accent2);background:#1f120d;padding:11px 15px;font-size:14px;color:#ecd2c5;margin:14px 0}
+.note b{color:#ffb39c}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0 18px;background:var(--panel)}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);background:var(--panel2);font-weight:600;white-space:nowrap}
+td:first-child{white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:14px}
+.card{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);padding:16px 18px;transition:border-color .12s}
+.card:hover{border-color:var(--accent)}
+.card b{display:block;color:var(--accent);font-family:var(--serif);font-size:18px;margin-bottom:4px}
+.card span{display:block;color:var(--muted);font-size:14px}
+.card em{display:block;font-style:normal;color:var(--dim);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;margin-top:8px;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;margin-top:14px}
+.gallery figure{background:var(--panel);border:1px solid var(--line)}
+.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.gallery figcaption{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--dim);padding:8px 10px;text-transform:uppercase}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:10px 16px;text-decoration:none}
+.btn:hover{background:var(--accent);color:#1a130d}
+.btn.alt{color:var(--muted);border-color:var(--line2)}
+.btn.alt:hover{background:var(--panel2);color:var(--ink)}
+.src{font-family:var(--mono);font-size:10px;letter-spacing:.06em;border:1px solid var(--line2);color:var(--dim);padding:1px 5px;white-space:nowrap;text-transform:uppercase}
+details.faq{border-bottom:1px solid var(--line);padding:12px 0}
+details.faq summary{cursor:pointer;color:var(--ink);font-weight:600;font-size:15.5px;list-style:none}
+details.faq summary::before{content:"+ ";color:var(--accent);font-family:var(--mono)}
+details.faq[open] summary::before{content:"− "}
+details.faq p{margin:8px 0 0;font-size:14.5px}
+.tci{display:flex;gap:14px;align-items:flex-start;border-bottom:1px dashed var(--line);padding:14px 0}
+.tci .yr{font-family:var(--serif);font-size:26px;color:var(--accent);min-width:72px;line-height:1.1}
+.tci b{display:block;color:var(--ink);font-size:16px}
+.tci span{display:block;color:var(--muted);font-size:14.5px}
+.legal{max-width:820px}
+.legal h2{font-size:20px;margin:26px 0 8px}
+.legal p,.legal li{font-size:15.5px}
+.legal .updated{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--dim);margin-bottom:18px;text-transform:uppercase}
+.legal .box{background:var(--panel);border:1px solid var(--line);padding:14px 16px;margin:14px 0}
+.legal-links a{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 40px;font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+footer p{margin-bottom:8px;font-size:11.5px;color:var(--dim)}
+footer a{color:var(--muted)}
+@media(max-width:720px){
+  .hero{height:360px}
+  .hero h1{font-size:26px}
+  .pagehead h1{font-size:25px}
+  header.hud .wrap{padding:10px 14px}
+  nav.main a{margin-left:10px;font-size:10.5px}
+  .wrap{padding:0 14px}
+  td:first-child{white-space:normal}
+}
+
+</style>
+</head>
+<body>
+<header class="hud">
+  <div class="wrap">
+    <a class="brand" href="/"><b>STRANGER THAN HEAVEN</b><span>FIELD NOTES</span></a>
+    <nav class="main">
+      <a href="/release-date/">Release</a>
+      <a href="/story/">Story</a>
+      <a href="/gameplay/" class="on">Gameplay</a>
+      <a href="/platforms/">Platforms</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Stranger Than Heaven Field Notes</a> / Gameplay</nav>
+  <div class="pagehead">
+    <h1>Stranger Than Heaven Gameplay — Combat, Weapons &amp; the Showman</h1>
+    <p class="lede">Two sides to the game, matching its tagline: extreme violence to survive, and musical talent to thrive. Here is how RGG Studio describes both, based on the official Steam page.</p>
+  </div>
+
+  <section class="blk">
+    <h2><span class="idx">01</span>Combat — you become Makoto, not just control him</h2>
+    <p>The fighting system is framed as “the most creative, intuitive, and extreme violence.” You don't just command Makoto Daito: you move his <b>left and right sides independently</b> as you attack, defend and force your way through.</p>
+    <ul>
+      <li><b>Strings and follow-ups:</b> follow a jab with a crushing blow; send enemies flying with a charged attack.</li>
+      <li><b>Grapples:</b> tackle staggering enemies, pin them to the ground and unleash a flurry of punches.</li>
+      <li><b>Defence:</b> block enemy strikes with one hand and instantly counter with the other — reading moves and creating openings is key.</li>
+      <li><b>Weapons:</b> knives, hammers, katanas and more; you master and enhance a wide range as you fight through era after era.</li>
+    </ul>
+  </section>
+
+  <section class="blk">
+    <h2><span class="idx">02</span>The showman — music, scouting and staging</h2>
+    <p>Early in the story, Makoto's guide and mentor discovers his hidden talent for music. Before long he is not only singing but stepping into the role of a <b>showman</b>, producing acts throughout Japan.</p>
+    <ul>
+      <li><b>Scout talent:</b> gather rumours from the streets and use them to find skilled singers and performers.</li>
+      <li><b>Collect sounds:</b> roam the town collecting every sound you can — a swish of a broom, a snoring neighbour, passing trains, distant animal cries, even the grunts and growls of enemies you fight.</li>
+      <li><b>Craft tracks:</b> combine those sounds to make original music for the nation to hear.</li>
+      <li><b>Put on the show:</b> choose the setlist, arrange the band, assign the cast and design the production — from lighting colours to staging.</li>
+    </ul>
+    <p>The game frames the result as Makoto's rags-to-riches rise to success as a master showman as he tours the country.</p>
+  </section>
+
+  <section class="blk">
+    <h2><span class="idx">03</span>Structure and genre</h2>
+    <p>The entire story spans <b>fifty years</b> and <b>five cities</b> across five eras (1915 Kokura → 1929 Kure → 1943 Minami → 1951 Atami → 1965 Shinjuku). The Steam page lists the game under Action, Adventure and RPG; SEGA lists it as a single-player action-adventure.</p>
+  </section>
+
+  <div class="note"><b>Not published yet:</b> RGG Studio has not released a full move list, skill tree, or detailed systems breakdown. This page only covers what the official description and announcements say.</div>
+
+<section class="blk"><h2><span class="idx">→</span> More field notes</h2><div class="cards"><a class="card" href="/story/"><b>Story & the five eras</b><span>Who Makoto is and where the story goes.</span></a>
+<a class="card" href="/release-date/"><b>Release date & editions</b><span>15 Jan 2027, prices and bonuses.</span></a>
+<a class="card" href="/platforms/"><b>Platforms & Game Pass</b><span>Where to play.</span></a></div></section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p>Unofficial fan guide for STRANGER THAN HEAVEN (RGG Studio / SEGA, 2027). Not affiliated with or endorsed by SEGA or Ryu Ga Gotoku Studio.</p>
+    <p>Sources: <a href="https://store.steampowered.com/app/4260840/" rel="nofollow noopener" target="_blank">Steam store page</a> and appdetails API (app 4260840, fetched 18 Dec 2026); <a href="https://www.sega.co.jp/en//release/260608_3.html?category=1&amp;page=1&amp;year=2026" rel="nofollow noopener" target="_blank">SEGA press release, 8 June 2026</a>; <a href="https://www.xbox.com/en-US/games/stranger-than-heaven" rel="nofollow noopener" target="_blank">Xbox.com game page</a>. Screenshots belong to SEGA/RGG Studio and are shown via Steam's public CDN.</p>
+    <p class="legal-links"><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms/">Terms</a></p>
+    <p>The game releases 15 January 2027; details can change before launch. Check the official site for final info.</p>
+  </div>
+</footer>
+<script src="/cookie-consent.js" defer></script>
+</body>
+</html>
