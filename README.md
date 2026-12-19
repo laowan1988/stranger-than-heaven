@@ -1,6 +1,6 @@
 # stranger-than-heaven
 
-Fan field notes for **STRANGER THAN HEAVEN** (RGG Studio / SEGA, releasing 15 Jan 2027). Static site, 9 pages.
+Fan field notes for **STRANGER THAN HEAVEN** (RGG Studio / SEGA, releasing 15 Jan 2027). Static site, 11 pages.
 
 Live: https://stranger-than-heaven.395632882.workers.dev/
 
@@ -11,6 +11,8 @@ Live: https://stranger-than-heaven.395632882.workers.dev/
 | `/story/` | stranger than heaven story | Makoto Daito, five eras/cities, cast |
 | `/gameplay/` | stranger than heaven gameplay | combat, weapons, showman system |
 | `/platforms/` | stranger than heaven platforms | PS5/Xbox/PC/Game Pass, Steam details |
+| `/demo/` | stranger than heaven demo | prologue demo out now (PS5/Xbox), save transfer, Bamboo Bokuto |
+| `/system-requirements/` | stranger than heaven system requirements | min/recommended PC specs |
 | `/about/` `/contact/` `/privacy-policy/` `/terms/` | — | legal pages |
 
 Data: Steam appdetails app 4260840 (steam_appdetails.json, fetched 18 Dec 2026) + SEGA press release 8 Jun 2026 + Xbox.com page.
