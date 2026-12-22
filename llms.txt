@@ -1,0 +1,32 @@
+# Stranger Than Heaven Field Notes
+
+> Guide to Stranger Than Heaven: release date, story, gameplay, platforms, demo, system requirements and theme song for the Ryu Ga Gotoku Studio (SEGA) action-adventure spanning five eras of Japan.
+
+Key facts:
+
+- Developer: Ryu Ga Gotoku Studio (the Like a Dragon / Yakuza team); publisher: SEGA. Single-player action-adventure RPG.
+- Release date: 15 January 2027. Platforms: PS5, Xbox, PC, plus Xbox Cloud and Game Pass.
+- One protagonist across five eras of Japan (1915-1965) and five cities, from 1915 Kokura to 1965 Shinjuku.
+- Steam (China) price: 298 yuan standard, 398 yuan Deluxe.
+- The theme song features Snoop Dogg, Tori Kelly, Satoshi Fujiwara and Ado - details on /song/.
+
+## Pages
+
+- [About — Stranger Than Heaven Field Notes](https://stranger-than-heaven.395632882.workers.dev/about/): About Stranger Than Heaven Field Notes: an unofficial fan guide to the 2027 RGG Studio / SEGA action-adventure, its sources and disclaimer.
+- [Contact — Stranger Than Heaven Field Notes](https://stranger-than-heaven.395632882.workers.dev/contact/): Contact Stranger Than Heaven Field Notes: corrections and copyright requests.
+- [Stranger Than Heaven Demo — Prologue Out Now (PS5, Xbox)](https://stranger-than-heaven.395632882.workers.dev/demo/): Free Stranger Than Heaven prologue demo out now on PS5 and Xbox Series X|S (17 Dec 2026): what it covers, save transfer, Bamboo Bokuto bonus and Steam plans.
+- [Stranger Than Heaven Gameplay — Combat & the Showman](https://stranger-than-heaven.395632882.workers.dev/gameplay/): How Stranger Than Heaven plays: left/right-hand combat, weapons, and the showman system — collect sounds, make music, stage shows.
+- [Stranger Than Heaven Guide (2027): Release, Story, Combat](https://stranger-than-heaven.395632882.workers.dev/): STRANGER THAN HEAVEN releases 15 Jan 2027 on PS5, Xbox, PC and Game Pass. Story, five eras, combat, editions, demo and specs.
+- [Stranger Than Heaven Platforms, Game Pass & PC Specs](https://stranger-than-heaven.395632882.workers.dev/platforms/): Stranger Than Heaven platforms: PS5, Xbox Series X|S, Xbox on PC, Xbox Cloud and Steam — Game Pass day one, demo and PC requirements.
+- [Privacy Policy — Stranger Than Heaven Field Notes](https://stranger-than-heaven.395632882.workers.dev/privacy-policy/): Privacy Policy for Stranger Than Heaven Field Notes: no accounts, server logs, Google Analytics/ads disclosures.
+- [Stranger Than Heaven Release Date, Price & Editions](https://stranger-than-heaven.395632882.workers.dev/release-date/): STRANGER THAN HEAVEN releases 15 January 2027 on PS5, Xbox Series X|S, Xbox on PC, Xbox Cloud and Steam — day one on Game Pass.
+- [Stranger Than Heaven Theme Song — Singers & Lyric Video](https://stranger-than-heaven.395632882.workers.dev/song/): STRANGER THAN HEAVEN theme song: Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado (17 Dec 2026) — credits, in-game roles, lyric video and where to listen.
+- [Stranger Than Heaven Story — Five Eras, Five Cities](https://stranger-than-heaven.395632882.workers.dev/story/): Stranger Than Heaven's story: Makoto Daito, born in San Francisco 1915, stows away to Japan — five eras, five cities, and the cast.
+- [Stranger Than Heaven PC System Requirements](https://stranger-than-heaven.395632882.workers.dev/system-requirements/): Stranger Than Heaven PC specs: Windows 11, 65 GB, minimum i5-8400 / RTX 2060 / 10 GB RAM; recommended i7-8700K / RTX 4070 / 16 GB for 1080p 60 FPS.
+- [Terms of Use — Stranger Than Heaven Field Notes](https://stranger-than-heaven.395632882.workers.dev/terms/): Terms of Use for Stranger Than Heaven Field Notes: independent fan site, information only, acceptable use and liability.
+
+## Notes
+
+- Independent fan guide, not affiliated with Ryu Ga Gotoku Studio or SEGA. Pre-release details can change; check the official store page before buying.
+- Every page carries FAQPage JSON-LD mirrored from its visible FAQ; the home page also carries WebSite JSON-LD.
+- Rebuild: python build.py regenerates pages, sitemap.xml, JSON-LD and this llms.txt.
