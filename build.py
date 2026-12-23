@@ -182,7 +182,7 @@ home_body = """
   <div class="shade"></div>
   <div class="htxt">
     <div class="wrap">
-      <div class="kicker">Fan Guide · Release 15 Jan 2027 · Updated 18 Dec 2026</div>
+      <div class="kicker">Fan Guide · Release 15 Jan 2027 · Updated 22 Dec 2026</div>
       <h1>Stranger Than Heaven — Release Date, Story, Gameplay &amp; Platforms</h1>
       <p class="lede">A fifty-year action-adventure saga from Ryu Ga Gotoku Studio (SEGA): one man, five eras of Japan, and a fight through 1915 Kokura to 1965 Shinjuku. Everything confirmed so far — story, cities, combat, showman systems, editions and platforms — in one place.</p>
     </div>
@@ -239,7 +239,7 @@ home_body = """
     <details class="faq"><summary>What platforms?</summary><p>PlayStation 5, Xbox Series X|S, Xbox on PC, Xbox Cloud Gaming and PC via Steam. <a href="/platforms/">Full details</a>.</p></details>
     <details class="faq"><summary>How much does it cost?</summary><p>On Steam (China) the standard edition is ¥298 and the Deluxe Edition ¥398. In Japan the physical standard is 8,990 yen (incl. tax). <a href="/release-date/">All editions</a>.</p></details>
     <details class="faq"><summary>Is it an RPG?</summary><p>The Steam page lists it under Action, Adventure and RPG. It is a single-player game with a fifty-year story across five eras.</p></details>
-    <details class="faq"><summary>Is there a pre-order bonus?</summary><p>Yes — pre-ordering or pre-purchasing gets the in-game weapon <b>Dosu: Kagekiri</b>, unlocked as you progress through the story.</p></details>
+    <details class="faq"><summary>Is there a pre-order bonus?</summary><p>Yes — pre-ordering or pre-purchasing gets the in-game weapon <b>Dosu: Kagekiri</b>, unlocked as you progress through the story. Separately, SEGA is giving a <b>Steel-Core Crowbar</b> to anyone who creates a SEGA Account and links their platform (announced 22 December 2026).</p></details>
     <details class="faq"><summary>Is there a demo?</summary><p>Yes on console: the free prologue demo (1915 Kokura) launched 17 December 2026 on PS5 and Xbox Series X|S. Progress carries over into the full game and unlocks the <b>Bamboo Bokuto</b> weapon. The Steam demo arrives with the full game on 15 January 2027.</p></details>
   </section>
 
@@ -293,6 +293,7 @@ rel_body = """
   <section class="blk">
     <h2><span class="idx">03</span>What the pre-order bonus is</h2>
     <p>Pre-ordering or pre-purchasing any edition (physical or digital) gives the DLC weapon <b>Dosu: Kagekiri</b> — a short blade. SEGA says it unlocks as you advance through the game; it is not a separate mission or a gameplay skip.</p>
+    <p>There is also a separate <b>SEGA Account reward</b>: create a SEGA Account and link your platform to receive the <b>Steel-Core Crowbar</b> in the game (announced 22 December 2026).</p>
   </section>
 
   <section class="blk">
@@ -889,6 +890,7 @@ SITE_GEO = {
         "One protagonist across five eras of Japan (1915-1965) and five cities, from 1915 Kokura to 1965 Shinjuku.",
         "Steam (China) price: 298 yuan standard, 398 yuan Deluxe.",
         "The theme song features Snoop Dogg, Tori Kelly, Satoshi Fujiwara and Ado - details on /song/.",
+        "Bonuses: pre-ordering any edition gives the in-game weapon Dosu: Kagekiri; creating a SEGA Account and linking your platform gives the Steel-Core Crowbar (announced 22 December 2026).",
     ],
     "note": "Independent fan guide, not affiliated with Ryu Ga Gotoku Studio or SEGA. Pre-release details can change; check the official store page before buying.",
 }
